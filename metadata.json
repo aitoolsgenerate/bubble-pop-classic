@@ -1,0 +1,6 @@
+{
+  "name": "Bubble Pop Classic",
+  "description": "A vibrant classic hex-grid bubble shooter featuring 18 handcrafted puzzle formations, bank-shot aiming, power-up orbs, combo chains, and endless arcade mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
