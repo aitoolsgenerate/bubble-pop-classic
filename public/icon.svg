@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="85%" r="80%">
+      <stop offset="0%" stop-color="#1e78e0" />
+      <stop offset="50%" stop-color="#0c3673" />
+      <stop offset="100%" stop-color="#061836" />
+    </radialGradient>
+    <radialGradient id="red" cx="35%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#ff8a95" />
+      <stop offset="45%" stop-color="#ef2b3d" />
+      <stop offset="100%" stop-color="#8f0a1b" />
+    </radialGradient>
+    <radialGradient id="green" cx="35%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#8cffaa" />
+      <stop offset="45%" stop-color="#19c956" />
+      <stop offset="100%" stop-color="#066628" />
+    </radialGradient>
+    <radialGradient id="yellow" cx="35%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#fff59c" />
+      <stop offset="45%" stop-color="#ffca18" />
+      <stop offset="100%" stop-color="#a66d00" />
+    </radialGradient>
+    <radialGradient id="blue" cx="35%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#8fd0ff" />
+      <stop offset="45%" stop-color="#1e88ff" />
+      <stop offset="100%" stop-color="#083a8c" />
+    </radialGradient>
+    <radialGradient id="purple" cx="35%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#e2a3ff" />
+      <stop offset="45%" stop-color="#a938ff" />
+      <stop offset="100%" stop-color="#4d0a94" />
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)" />
+  <circle cx="156" cy="148" r="56" fill="url(#red)" />
+  <circle cx="256" cy="148" r="56" fill="url(#green)" />
+  <circle cx="356" cy="148" r="56" fill="url(#blue)" />
+  <circle cx="206" cy="236" r="56" fill="url(#purple)" />
+  <circle cx="306" cy="236" r="56" fill="url(#yellow)" />
+  <line x1="256" y1="364" x2="256" y2="296" stroke="#bae6fd" stroke-width="10" stroke-linecap="round" stroke-dasharray="1 20" />
+  <circle cx="256" cy="414" r="54" fill="none" stroke="#bae6fd" stroke-width="8" stroke-opacity="0.7" />
+  <circle cx="256" cy="414" r="42" fill="url(#yellow)" />
+</svg>

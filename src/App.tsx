@@ -18,6 +18,8 @@ import {
 import { GameCanvas } from './components/GameCanvas';
 import { LevelSelectModal } from './components/LevelSelectModal';
 import { GameOverModal, LevelClearModal, PauseModal } from './components/OverlayModals';
+import { OfflineIndicator } from './components/OfflineIndicator';
+import { PWAInstallButton } from './components/PWAInstallButton';
 import { SettingsModal } from './components/SettingsModal';
 import { BubbleGameEngine } from './game/engine';
 import { LEVELS } from './game/levels';
@@ -308,28 +310,33 @@ export default function App() {
           {/* Title Screen Overlay on top of live animated mosaic */}
           {current?.screen === 'TITLE_MENU' && (
             <div className="absolute inset-0 z-20 flex flex-col items-center justify-between bg-gradient-to-b from-[#061d45]/25 via-[#051a3f]/55 to-[#041430]/95 p-5 pb-8 text-center">
-              {/* Quick top-right Settings & Music buttons on Title */}
-              <div className="flex w-full items-center justify-end gap-2">
-                <button
-                  type="button"
-                  onClick={() => engine.toggleMusic()}
-                  aria-label={current.musicEnabled ? 'Mute music' : 'Enable music'}
-                  className={`flex h-10 w-10 items-center justify-center rounded-xl border backdrop-blur-sm transition ${
-                    current.musicEnabled
-                      ? 'border-sky-300/50 bg-[#0b2f69]/80 text-sky-100 hover:bg-[#13428e]'
-                      : 'border-white/15 bg-[#061c42]/70 text-white/45 hover:text-white'
-                  }`}
-                >
-                  <Music className="h-4 w-4" />
-                </button>
-                <button
-                  type="button"
-                  onClick={() => openSettings(false)}
-                  aria-label="Open settings"
-                  className="flex h-10 w-10 items-center justify-center rounded-xl border border-sky-200/35 bg-[#0b2f69]/80 text-sky-100 backdrop-blur-sm transition hover:bg-[#13428e]"
-                >
-                  <Settings className="h-4 w-4" />
-                </button>
+              {/* Quick top bar: Install (when eligible) + Music & Settings */}
+              <div className="flex w-full items-center justify-between gap-2">
+                <div>
+                  <PWAInstallButton variant="compact" />
+                </div>
+                <div className="flex items-center gap-2">
+                  <button
+                    type="button"
+                    onClick={() => engine.toggleMusic()}
+                    aria-label={current.musicEnabled ? 'Mute music' : 'Enable music'}
+                    className={`flex h-10 w-10 items-center justify-center rounded-xl border backdrop-blur-sm transition ${
+                      current.musicEnabled
+                        ? 'border-sky-300/50 bg-[#0b2f69]/80 text-sky-100 hover:bg-[#13428e]'
+                        : 'border-white/15 bg-[#061c42]/70 text-white/45 hover:text-white'
+                    }`}
+                  >
+                    <Music className="h-4 w-4" />
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => openSettings(false)}
+                    aria-label="Open settings"
+                    className="flex h-10 w-10 items-center justify-center rounded-xl border border-sky-200/35 bg-[#0b2f69]/80 text-sky-100 backdrop-blur-sm transition hover:bg-[#13428e]"
+                  >
+                    <Settings className="h-4 w-4" />
+                  </button>
+                </div>
               </div>
 
               <div className="animate-pop-in flex w-full max-w-xs flex-col items-center">
@@ -501,6 +508,7 @@ export default function App() {
           </footer>
         )}
       </section>
+      <OfflineIndicator />
     </main>
   );
 }

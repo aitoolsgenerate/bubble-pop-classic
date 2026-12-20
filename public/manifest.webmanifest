@@ -1,0 +1,37 @@
+{
+  "id": "./",
+  "name": "Bubble Pop Classic",
+  "short_name": "Bubble Pop",
+  "description": "A vibrant classic hex-grid bubble shooter featuring 18 handcrafted puzzle formations, bank-shot aiming, power-up orbs, combo chains, and endless arcade mode.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait",
+  "background_color": "#061836",
+  "theme_color": "#061836",
+  "lang": "en",
+  "dir": "ltr",
+  "categories": ["games", "puzzle"],
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

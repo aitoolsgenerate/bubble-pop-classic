@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { Eye, Music, RotateCcw, Volume2, VolumeX, X } from 'lucide-react';
+import { PWAInstallButton } from './PWAInstallButton';
 import { drawGlossyBubble } from '../game/renderer';
 import {
   PIECE_SHAPES,
@@ -238,6 +239,8 @@ export function SettingsModal({
                 />
               </button>
             </div>
+
+            <PWAInstallButton variant="settings" />
 
             {!confirmReset ? (
               <button
